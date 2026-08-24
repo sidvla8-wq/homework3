@@ -37,7 +37,7 @@ def contacts():
     return read_html("contacts.html")
 
 
-# Временные маршруты (с .html), чтобы браузер не получал 404
+# Временные маршруты (с .html), чтобы браузер не получал 404.
 @app.route("/index.html")
 def index_html():
     return read_html("index.html")
