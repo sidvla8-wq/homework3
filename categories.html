@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Категории</title>
+    <style>
+        body { margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f4f6f9; color: #333; }
+        .layout { display: flex; min-height: 100vh; }
+        .sidebar { width: 220px; background: #2c3e50; color: #ecf0f1; height: 100vh; flex-shrink: 0; display: flex; flex-direction: column; }
+        .sidebar a { display: block; padding: 14px 16px; color: #bdc3c7; text-decoration: none; transition: 0.2s; }
+        .sidebar a:hover { background: #34495e; color: #fff; }
+        .sidebar .active { background: #3498db; color: #fff; font-weight: 600; }
+        .main-content { flex: 1; padding: 30px; }
+        h1 { color: #2c3e50; margin-bottom: 25px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; }
+        .card { background: #fff; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); overflow: hidden; transition: transform 0.2s, box-shadow 0.2s; }
+        .card:hover { transform: translateY(-4px); box-shadow: 0 6px 16px rgba(0,0,0,0.12); }
+        .card-img { height: 120px; background: #eee; display: flex; align-items: center; justify-content: center; color: #95a5a6; font-size: 50px; }
+        .card-body { padding: 18px; }
+        .card-title { font-size: 18px; font-weight: 700; color: #2c3e50; margin: 0 0 10px 0; }
+        .card-desc { font-size: 13px; color: #7f8c8d; line-height: 1.4; }
+        .btn-view { display: inline-block; margin-top: 12px; padding: 6px 12px; background: #ecf0f1; color: #2c3e50; text-decoration: none; border-radius: 4px; font-size: 13px; }
+        .btn-view:hover { background: #bdc3c7; }
+    </style>
+</head>
+<body>
+    <div class="layout">
+        <div class="sidebar">
+            <a href="/">Главная</a>
+            <a href="/categories" class="active">Категории</a>
+            <a href="/orders">Заказы</a>
+            <a href="/contacts">Контакты</a>
+        </div>
+        <div class="main-content">
+            <h1>Категории товаров</h1>
+            <div class="grid">
+                <div class="card">
+                    <div class="card-img">💻</div>
+                    <div class="card-body">
+                        <h3 class="card-title">Компьютеры и ноутбуки</h3>
+                        <p class="card-desc">Стационарные ПК, игровые ноутбуки, рабочие станции.</p>
+                        <a href="#" class="btn-view">Смотреть товары</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img">📱</div>
+                    <div class="card-body">
+                        <h3 class="card-title">Смартфоны и планшеты</h3>
+                        <p class="card-desc">Телефоны, планшеты, аксессуары, чехлы и защитные стёкла.</p>
+                        <a href="#" class="btn-view">Смотреть товары</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img">🖱️</div>
+                    <div class="card-body">
+                        <h3 class="card-title">Периферия и аксессуары</h3>
+                        <p class="card-desc">Клавиатуры, мыши, наушники, веб‑камеры, кабели.</p>
+                        <a href="#" class="btn-view">Смотреть товары</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img">📷</div>
+                    <div class="card-body">
+                        <h3 class="card-title">Фото и видеотехника</h3>
+                        <p class="card-desc">Зеркальные и беззеркальные камеры, объективы, стабилизаторы.</p>
+                        <a href="#" class="btn-view">Смотреть товары</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

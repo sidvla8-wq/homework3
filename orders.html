@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мои заказы</title>
+    <style>
+        body { margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f4f6f9; color: #333; }
+        .layout { display: flex; min-height: 100vh; }
+        .sidebar { width: 220px; background: #2c3e50; color: #ecf0f1; height: 100vh; flex-shrink: 0; display: flex; flex-direction: column; }
+        .sidebar a { display: block; padding: 14px 16px; color: #bdc3c7; text-decoration: none; transition: 0.2s; }
+        .sidebar a:hover { background: #34495e; color: #fff; }
+        .sidebar .active { background: #3498db; color: #fff; font-weight: 600; }
+        .main-content { flex: 1; padding: 30px; }
+        h1 { color: #2c3e50; margin-bottom: 25px; }
+        .order-list { list-style: none; padding: 0; margin: 0; }
+        .order-item { background: #fff; border-left: 4px solid #3498db; box-shadow: 0 2px 8px rgba(0,0,0,0.06); margin-bottom: 16px; padding: 20px; border-radius: 6px; }
+        .order-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px; }
+        .order-id { font-weight: 700; color: #2c3e50; }
+        .order-status { font-size: 13px; padding: 4px 8px; border-radius: 4px; color: #fff; background: #2ecc71; }
+        .order-date { font-size: 13px; color: #7f8c8d; }
+        .order-details { color: #555; line-height: 1.5; margin-bottom: 12px; }
+        .order-total { font-weight: 700; font-size: 16px; color: #2c3e50; }
+    </style>
+</head>
+<body>
+    <div class="layout">
+        <div class="sidebar">
+            <a href="/">Главная</a>
+            <a href="/categories">Категории</a>
+            <a href="/orders" class="active">Заказы</a>
+            <a href="/contacts">Контакты</a>
+        </div>
+        <div class="main-content">
+            <h1>Мои заказы</h1>
+            <ul class="order-list">
+                <li class="order-item">
+                    <div class="order-header">
+                        <span class="order-id">#1024</span>
+                        <span class="order-status">В обработке</span>
+                    </div>
+                    <div class="order-date">Дата: 23.08.2026, 14:32</div>
+                    <div class="order-details">Ноутбук Pro X (1 шт.), Механическая клавиатура (1 шт.)</div>
+                    <div class="order-total">Итого: 97 480 ₽</div>
+                </li>
+                <li class="order-item">
+                    <div class="order-header">
+                        <span class="order-id">#1019</span>
+                        <span class="order-status" style="background:#f39c12">Ожидает оплаты</span>
+                    </div>
+                    <div class="order-date">Дата: 21.08.2026, 09:15</div>
+                    <div class="order-details">Смартфон Ultra S (1 шт.)</div>
+                    <div class="order-total">Итого: 49 990 ₽</div>
+                </li>
+                <li class="order-item">
+                    <div class="order-header">
+                        <span class="order-id">#987</span>
+                        <span class="order-status" style="background:#2ecc71">Доставлен</span>
+                    </div>
+                    <div class="order-date">Дата: 15.08.2026, 11:40</div>
+                    <div class="order-details">Беспроводные наушники (1 шт.)</div>
+                    <div class="order-total">Итого: 3 990 ₽</div>
+                </li>
+                <li class="order-item">
+                    <div class="order-header">
+                        <span class="order-id">#950</span>
+                        <span class="order-status" style="background:#e74c3c">Отменён</span>
+                    </div>
+                    <div class="order-date">Дата: 12.08.2026, 17:22</div>
+                    <div class="order-details">Клавиатура, мышь, наушники</div>
+                    <div class="order-total">Итого: 18 470 ₽</div>
+                </li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
